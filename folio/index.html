@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio — Notes Toward a Winter Issue</title>
+<meta name="description" content="Folio is a quiet document editor that keeps your writing on this device.">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="appbar">
+  <div class="mark" aria-hidden="true">
+    <svg viewBox="0 0 20 20" fill="none"><path d="M5 2.5h7l3.5 3.5v11.5H5z" fill="#FFFDF8"/><path d="M12 2.5V6h3.5" fill="#C9CEE4"/><path d="M7.5 9.5h5M7.5 12h5M7.5 14.5h3" stroke="#33407A" stroke-width="1.2" stroke-linecap="round"/></svg>
+  </div>
+  <div class="titles">
+    <input class="doc-title" id="title" aria-label="Document title" spellcheck="false" autocomplete="off">
+    <div class="crumbs">Folio · Field Notes No. 12 · Drafts</div>
+  </div>
+  <div class="status" aria-live="polite"><span class="dot"></span><span class="label" id="saved">Saved on this device</span></div>
+  <button class="ghost" id="restore" title="Replace this document with the original sample">Restore sample</button>
+</header>
+
+<div class="toolbar-wrap">
+  <div class="toolbar" role="toolbar" aria-label="Formatting">
+    <button class="tb" data-cmd="undo" title="Undo (⌘Z)" aria-label="Undo"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 5 4 8.5 7.5 12"/><path d="M4 8.5h8a4 4 0 0 1 0 8H9"/></svg></button>
+    <button class="tb" data-cmd="redo" title="Redo (⇧⌘Z)" aria-label="Redo"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 5 16 8.5 12.5 12"/><path d="M16 8.5H8a4 4 0 0 0 0 8h3"/></svg></button>
+    <span class="sep"></span>
+    <button class="tb serif" data-block="p" title="Body text" aria-label="Body text">Text</button>
+    <button class="tb serif" data-block="h1" title="Heading" aria-label="Heading">H1</button>
+    <button class="tb serif" data-block="h2" title="Subheading" aria-label="Subheading">H2</button>
+    <button class="tb" data-block="blockquote" title="Quotation" aria-label="Quotation"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 4.5v11"/><path d="M8 7h8M8 10h8M8 13h5"/></svg></button>
+    <span class="sep"></span>
+    <button class="tb serif" data-cmd="bold" title="Bold (⌘B)" aria-label="Bold"><b>B</b></button>
+    <button class="tb serif" data-cmd="italic" title="Italic (⌘I)" aria-label="Italic"><i style="font-weight:500">I</i></button>
+    <button class="tb serif" data-cmd="underline" title="Underline (⌘U)" aria-label="Underline"><u style="font-weight:500">U</u></button>
+  </div>
+</div>
+
+<main class="desk">
+  <article class="sheet">
+    <div class="doc" id="doc" contenteditable="true" spellcheck="true" role="textbox" aria-multiline="true" aria-label="Document"></div>
+  </article>
+</main>
+
+<footer class="footbar"><span id="count"></span><span>Kept on this device only</span></footer>
+
+<template id="sample-title">Notes Toward a Winter Issue</template>
+<template id="sample">
+<h1>Notes toward a winter issue</h1>
+<p>The theme for No. 12 is <em>waiting</em>. Not as a virtue, and not as an inconvenience, but as the part of the work that does the seeing. Every piece in the issue should leave the reader with a little more patience than they arrived with.</p>
+<h2>The lead essay</h2>
+<p>Ines’s piece on the salt lake opens the issue. It works because it never tells you the view is beautiful; it tells you how long it took to notice. Keep the photographs few and large, and let the text breathe between them.</p>
+<p>Open question: should the pull quote sit before or after the mirror photograph? Before, I think. The reader should arrive at the picture already slowed down.</p>
+<h2>Lines worth keeping</h2>
+<p>A running collection of sentences, captions and fragments from the photographs and pages we’re drawing on.</p>
+<blockquote class="slot" data-hint="Paste a line worth keeping…"><br></blockquote>
+<h2>Design</h2>
+<p>Use the <b>Late Light</b> palette from the Studio board: brass, rose and ink, with harbour blue held back for a single spread. Headlines in Didot, body in a warm book face, captions small and plain.</p>
+<p>The itinerary pages should feel like a notebook rather than a brochure. One map sketch, honest timings, and the hour of the best light for each day.</p>
+<h2>Still to do</h2>
+<p>Confirm photograph selections with the photographer. Write captions in the field-note voice: what time it was, what the light was doing, how long we waited.</p>
+</template>
+
+<script src="folio.js"></script>
+</body>
+</html>

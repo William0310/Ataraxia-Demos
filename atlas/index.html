@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas — Field Research for Slow Travel</title>
+<meta name="description" content="Atlas collects destination research, light notes and day-by-day itineraries for photographers who like to travel slowly.">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon-180.png">
+<link rel="stylesheet" href="styles.css">
+<script src="../shared/photos/photos.js"></script>
+<script src="../shared/photo-slots.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="./">
+    <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="1.6"/><path d="M16 3c-5 4.5-5 21.5 0 26M16 3c5 4.5 5 21.5 0 26M3.5 12.5h25M3.5 19.5h25" stroke="currentColor" stroke-width="1.1" opacity=".7"/><circle cx="21.5" cy="10" r="2.6" fill="#B65A3C"/></svg>
+    Atlas
+  </a>
+  <nav>
+    <a href="./" aria-current="page">Destinations</a>
+    <a href="itinerary.html">Itineraries</a>
+    <a href="#compare">Compare</a>
+    <a href="../field-notes/">Field Notes</a>
+    <a href="https://wphotographs.com/">Photographs</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="eyebrow">Winter research · 6 destinations</div>
+    <h1>Go where the light is good.</h1>
+    <p>Atlas is a working file for slow journeys: where to stand, which hour to be there, and how long to stay. Every place here has been walked, waited in and photographed.</p>
+  </div>
+  <a class="feature" href="itinerary.html">
+    <div class="ph" data-photo="atlas-feature" data-tone="salt" data-alt="A salt lake under a pale evening sky"></div>
+    <div class="body">
+      <div class="eyebrow">Featured itinerary</div>
+      <h2>Eight days on the high plateau</h2>
+      <p>Monastery, lake and salt flat, paced around the evening light.</p>
+      <div class="facts"><span><b>8</b> days</span><span><b>June – Sept</b></span><span>Pace <b>Slow</b></span></div>
+    </div>
+  </a>
+</section>
+
+<div class="filters" role="group" aria-label="Filter destinations">
+  <span class="lbl">Filter</span>
+  <button class="chip" aria-pressed="true" data-filter="all">All</button>
+  <button class="chip" aria-pressed="false" data-filter="china">China</button>
+  <button class="chip" aria-pressed="false" data-filter="japan">Japan</button>
+  <button class="chip" aria-pressed="false" data-filter="mountains">Mountains</button>
+  <button class="chip" aria-pressed="false" data-filter="water">Water</button>
+  <button class="chip" aria-pressed="false" data-filter="heritage">Heritage</button>
+</div>
+
+<section class="dests">
+  <article class="dest" id="qinghai" data-tags="china water mountains">
+    <div class="ph" data-photo="atlas-qinghai" data-tone="salt" data-alt="Qinghai Lake under a wide sky"></div>
+    <div class="body">
+      <div class="region">Qinghai · China</div>
+      <h3>Qinghai Lake &amp; the salt flats</h3>
+      <p>China’s largest lake, high on the plateau, and a salt lake to the west that turns into a mirror on still evenings.</p>
+      <dl><dt>Best light</dt><dd>The last hour before sunset</dd><dt>Season</dt><dd>June to September</dd><dt>Stay</dt><dd>Four nights at least</dd></dl>
+      <div class="links"><a href="itinerary.html">8-day itinerary</a><a href="../field-notes/articles/the-patience-of-light.html">Read in Field Notes</a><a href="https://wphotographs.com/album.html?a=qinghai">Photographs ↗</a></div>
+    </div>
+  </article>
+
+  <article class="dest" id="lijiang" data-tags="china mountains heritage">
+    <div class="ph" data-photo="atlas-lijiang" data-tone="dawn" data-alt="A snow mountain above an old town at dawn"></div>
+    <div class="body">
+      <div class="region">Yunnan · China</div>
+      <h3>Lijiang &amp; Jade Dragon Snow Mountain</h3>
+      <p>Canals and stone bridges in the old town, and a mountain that rearranges its clouds every few minutes.</p>
+      <dl><dt>Best light</dt><dd>Early morning, before the crowds</dd><dt>Season</dt><dd>October to April</dd><dt>Stay</dt><dd>Three nights</dd></dl>
+      <div class="links"><a href="../field-notes/">Field Notes</a><a href="https://wphotographs.com/album.html?a=lijiang">Photographs ↗</a></div>
+    </div>
+  </article>
+
+  <article class="dest" id="xinjiang" data-tags="china mountains water">
+    <div class="ph" data-photo="atlas-xinjiang" data-tone="forest" data-alt="Spruce forest and a river valley in long evening light"></div>
+    <div class="body">
+      <div class="region">Northern Xinjiang · China</div>
+      <h3>The grassland valleys</h3>
+      <p>Spruce, meltwater and valleys that keep opening into bigger valleys. Summer days run late, so the good light does too.</p>
+      <dl><dt>Best light</dt><dd>Late evening</dd><dt>Season</dt><dd>July to early October</dd><dt>Stay</dt><dd>A week or more</dd></dl>
+      <div class="links"><a href="../studio/">Palette at The Studio</a><a href="https://wphotographs.com/album.html?a=xinjiang">Photographs ↗</a></div>
+    </div>
+  </article>
+
+  <article class="dest" id="kyoto" data-tags="japan heritage">
+    <div class="ph" data-photo="atlas-kyoto" data-tone="forest" data-alt="Moss garden and temple steps after rain"></div>
+    <div class="body">
+      <div class="region">Kansai · Japan</div>
+      <h3>Kyoto, after the rain</h3>
+      <p>Moss, cedar and wet stone. The temples are quietest in the hour after a shower, when the colour of everything deepens.</p>
+      <dl><dt>Best light</dt><dd>Overcast mornings</dd><dt>Season</dt><dd>June rains, or November</dd><dt>Stay</dt><dd>Four nights</dd></dl>
+      <div class="links"><a href="../field-notes/">Field Notes dispatch</a><a href="https://wphotographs.com/album.html?a=japan">Photographs ↗</a></div>
+    </div>
+  </article>
+
+  <article class="dest" id="beijing" data-tags="china heritage water">
+    <div class="ph" data-photo="atlas-beijing" data-tone="ochre" data-alt="Painted palace gates and willows beside a lake"></div>
+    <div class="body">
+      <div class="region">Beijing · China</div>
+      <h3>The Summer Palace</h3>
+      <p>Lacquer, gold leaf and willow, from the painted gates down to the water at Kunming Lake.</p>
+      <dl><dt>Best light</dt><dd>Late afternoon</dd><dt>Season</dt><dd>Autumn</dd><dt>Stay</dt><dd>One long day</dd></dl>
+      <div class="links"><a href="../studio/#palettes">Lacquer &amp; Gold palette</a><a href="https://wphotographs.com/album.html?a=beijing">Photographs ↗</a></div>
+    </div>
+  </article>
+
+  <article class="dest" id="datong" data-tags="china heritage mountains">
+    <div class="ph" data-photo="atlas-datong" data-tone="rose" data-alt="Old timber temple halls and wind-blown hills"></div>
+    <div class="body">
+      <div class="region">Shanxi · China</div>
+      <h3>Datong &amp; the old volcanoes</h3>
+      <p>Timber halls and carved grottoes in the city, then out onto bare hills where long-extinct volcanoes sit in a row.</p>
+      <dl><dt>Best light</dt><dd>Low winter sun</dd><dt>Season</dt><dd>October to March</dd><dt>Stay</dt><dd>Two nights</dd></dl>
+      <div class="links"><a href="../field-notes/">Field Notes</a><a href="https://wphotographs.com/album.html?a=datong">Photographs ↗</a></div>
+    </div>
+  </article>
+</section>
+
+<section class="block" id="compare">
+  <div class="block-head"><h2>Compare</h2><span>Pace, season and how much waiting each place asks of you</span></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Destination</th><th>Season</th><th>Best hour</th><th>Waiting</th><th>Getting there</th></tr></thead>
+      <tbody>
+        <tr><td>Qinghai Lake</td><td>Jun – Sep</td><td>Before sunset</td><td><span class="bar" style="width:84px"></span></td><td>Fly to Xining, then drive</td></tr>
+        <tr><td>Lijiang</td><td>Oct – Apr</td><td>Early morning</td><td><span class="bar" style="width:52px"></span></td><td>Direct flights</td></tr>
+        <tr><td>Northern Xinjiang</td><td>Jul – Oct</td><td>Late evening</td><td><span class="bar" style="width:96px"></span></td><td>Long drives between valleys</td></tr>
+        <tr><td>Kyoto</td><td>Jun, Nov</td><td>Overcast morning</td><td><span class="bar" style="width:40px"></span></td><td>Train from Osaka</td></tr>
+        <tr><td>Summer Palace</td><td>Autumn</td><td>Late afternoon</td><td><span class="bar" style="width:30px"></span></td><td>City metro</td></tr>
+        <tr><td>Datong</td><td>Oct – Mar</td><td>Low winter sun</td><td><span class="bar" style="width:60px"></span></td><td>High-speed rail from Beijing</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div><span class="logo">Atlas</span><br>Field research for slow travel.</div>
+  <div>Essays in <a href="../field-notes/">Field Notes</a> · Colour studies at <a href="../studio/">The Studio</a> · Trip notes in <a href="../folio/">Folio</a><br>Photographs courtesy of <a href="https://wphotographs.com/">Wphotographs</a></div>
+</footer>
+
+<script>
+  const chips = document.querySelectorAll('.chip');
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+    const f = chip.dataset.filter;
+    document.querySelectorAll('.dest').forEach((d) => { d.hidden = f !== 'all' && !d.dataset.tags.split(' ').includes(f); });
+  }));
+</script>
+</body>
+</html>
